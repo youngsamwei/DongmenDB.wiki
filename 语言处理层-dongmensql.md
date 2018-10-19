@@ -1,13 +1,13 @@
-### 3.1 create
+## create
 
-### 3.2 insert
+## insert
 
-### 3.3 select
+## select
 
-### 3.4 delete
+## delete
 
-### 3.5 column
+## column
 
-### 3.6 relational algebra
+## relational algebra
 
-### 3.7 关系代数查询优化
+## 关系代数查询优化
