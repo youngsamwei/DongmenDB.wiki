@@ -62,6 +62,8 @@ for S 中的每个元组 s DO
 ## 排序合并连接
 
 ## 索引连接
+对于R(X,Y) ![](http://mathurl.com/ycgmk3hy.png) S(Y,Z) 那么计算这个连接的一种方式就是检查R的每一个块，并在每一个块中考虑每一个元组t。令 ![](http://mathurl.com/y72mru9q.png) 是 t 的对应于属性Y的部分。使用索引来找S中所有在Y-部分上具有![](http://mathurl.com/y72mru9q.png)的元组。这些恰好是S中与R的元组t连接的元组，因此我们输出这些元组中每一个与t的连接。
+
 
 ## 哈希连接
-
+为了使用基于R(X,Y) ![](http://mathurl.com/ycgmk3hy.png) S(Y,Z)，我们分别把R和S中的元组哈希到M-1个桶中，总共是2(M-1)个桶，分别是![](http://mathurl.com/y9nd4a6q.png),![](http://mathurl.com/render.cgi?%5C%28R_2%5C%29%5Cnocache),![](http://mathurl.com/ybc9cq9c.png)....![](http://mathurl.com/ya2bn292.png)和![](http://mathurl.com/yd5sjpyx.png)。我们必须使用连接属性Y做散列关键字。这样我们就能确定，如果R与S的元组能够连接，那么它们必然出现在具有某个i值的对应的桶![](http://mathurl.com/ya52t8x5.png)和![](http://mathurl.com/y8z3rwr8.png)中，所有对应桶对的一个一趟连接最后完成这个我们称为哈希连接的算法
