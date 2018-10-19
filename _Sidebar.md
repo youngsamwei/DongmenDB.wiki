@@ -1,4 +1,4 @@
-## DongmenDB 技术文档
+## 技术文档
 
 1. [概述](https://github.com/youngsamwei/DongmenDB/wiki/documention-introduction)
 2. [shell](https://github.com/youngsamwei/DongmenDB/wiki/documention-shell)
