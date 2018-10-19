@@ -1,1 +1,1 @@
-Welcome to the DongmenDB wiki!
+DongmenDB 是一个用于教学的关系数据库管理系统。
