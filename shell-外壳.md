@@ -3,7 +3,9 @@
 ## 系统命令
 ### .open
 命令格式： .open <数据库名>
+
 举例： .open demodb
+
 作用：打开demodb数据库。
 
 ### .exit
