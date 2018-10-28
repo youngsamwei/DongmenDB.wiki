@@ -28,7 +28,9 @@
 ### .desc <数据表名>
 作用：显示数据表的结构。
 
-该命令在[shell.c](https://github.com/youngsamwei/DongmenDB/blob/master/src/shell/shell.c)的dongmendb_shell_handle_cmd_desc函数中实现。此函数仅获得了数据表信息，但没有显示结果。
+该命令在[shell.c](https://github.com/youngsamwei/DongmenDB/blob/master/src/shell/shell.c)的dongmendb_shell_handle_cmd_desc函数中实现。
+
+此函数仅获得了数据表信息，但没有显示结果。
 
 
 ## 执行 sql 语句
