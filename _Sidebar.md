@@ -1,7 +1,7 @@
 ## 技术文档
 
 1. [DongmenDB 概述](https://github.com/youngsamwei/DongmenDB/wiki/DongmenDB-概述)
-2. [shell 外壳](https://github.com/youngsamwei/DongmenDB/wiki/shell-外壳)
+2. [shell 命令行](https://github.com/youngsamwei/DongmenDB/wiki/shell-命令行)
 3. [语言处理层 dongmendsl](https://github.com/youngsamwei/DongmenDB/wiki/语言处理层-dongmensql)
 4. [词法语法分析 parser](https://github.com/youngsamwei/DongmenDB/wiki/词法语法分析-parser)
    - [词法分析器 tokenizer](https://github.com/youngsamwei/DongmenDB/wiki/%E8%AF%8D%E6%B3%95%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90-parser#%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90%E5%99%A8-tokenizer)
