@@ -20,10 +20,10 @@
 该命令在[shell.c](https://github.com/youngsamwei/DongmenDB/blob/master/src/shell/shell.c)的dongmendb_shell_handle_cmd_parse函数中实现。
 
 
-### .opt <sql语句>
+### .optimizer <sql语句>
 作用:解析并优化sql语句，并打印优化结果。但不执行此sql语句。
 
-但dongmendb中并未实现优化，需要在[dongmensql/optimizer.c](https://github.com/youngsamwei/DongmenDB/blob/master/src/dongmensql/optimizer.c)中实现。
+但dongmendb中并未实现优化，需要在[exp_05_02_condition_push_down.c](https://github.com/youngsamwei/DongmenDB/blob/master/src_experiment/exp_05_algebra_opt/exp_05_02_condition_push_down.c)中实现。
 
 ### .desc <数据表名>
 作用：显示数据表的结构。
