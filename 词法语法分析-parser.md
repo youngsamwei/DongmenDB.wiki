@@ -65,7 +65,7 @@ expression 模块的任务就是负责解析表达式，并在此过程中将其
 
    一个例子说明其存储方式：
 
-   ![ExpressionExample](https://i.loli.net/2018/11/03/5bdd0aebef1b2.png)
+   ![ExpressionExample](https://github.com/youngsamwei/DongmenDB/blob/master/doc/image/expression-example.png?raw=true)
 
 
 2. **终结符**就是表达式中不可再被分别的基本元素，可分为 6 种类型：
