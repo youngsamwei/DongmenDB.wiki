@@ -7,7 +7,7 @@
 
 2和3部分常被成为**查询优化器**。  
 
-![](https://i.loli.net/2018/10/14/5bc3507b9e098.png)
+![](https://github.com/youngsamwei/DongmenDB/blob/master/doc/image/physicalplan-query-optimizer.png?raw=true)
 
 example:  
 
